@@ -1,0 +1,17 @@
+/.vs/
+/bin/
+/obj/
+/tests/obj/
+*.vcxproj.user
+data/records.txt*
+data/rankings.txt
+data/profiles.txt
+/[Dd]ebug/
+/[Rr]elease/
+/x64/
+/x86/
+*.tmp
+*.log
+Thumbs.db
+.DS_Store
+

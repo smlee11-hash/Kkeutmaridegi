@@ -1,0 +1,18 @@
+PASS UTF-8 valid, malformed, overlong, surrogate and syllable limits
+PASS dictionary BOM, duplicates, invalid lines, korean allowlist and reload
+PASS dueum always on; final consonants retained; no reverse conversion
+PASS shared rule validation errors and dueum connection
+PASS one-shot counts dueum replies, current used set and self exclusion
+PASS korean and three-syllable rules change both validation and one-shot
+PASS score formula for every chance; syllables rather than UTF-8 bytes
+PASS actual game score on first, second and third attempts
+PASS three mistakes lose without word or score changes; restart and abort
+PASS opening and AI obey all eight setting combinations
+PASS easy and normal prefer familiar words; hard keeps strategy
+PASS ranking order, joint rank, stable ties, abort exclusion and UTF-8 roundtrip
+PASS corrupt/legacy records blocked; backup reset and malformed name rejection
+PASS write failure preserves final game result
+PASS console options/name/points/ranking end-to-end without hints
+EVIDENCE dictionary=479020 korean=254022 games=8 moves=37 long_rallies_ended_by_errors=6 max_start_ms=402 max_cached_start_ms=0
+PASS shipping dictionary all 8 rule combinations and three AI levels
+SUMMARY 16 groups passed; 0 failed.
